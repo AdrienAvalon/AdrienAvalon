@@ -34,6 +34,11 @@ Alongside them: experiments with AI agents and an FPS project in Unreal Engine.
 **SSH** terminals, **RDP / VNC** desktops, **SFTP** transfers and tunnels in a
 **Rust + Tauri** application that uses your existing OpenSSH configuration.
 
+Install it with **winget** or as .deb, .rpm, AppImage and macOS packages. Every published
+binary carries a verifiable **provenance attestation** (Sigstore). More than **2,000 tests**
+run on every commit on Linux, Windows and macOS, along with fuzzing and regular security
+audits.
+
 <a href="https://github.com/AdrienAvalon/avash#avash">
   <img src="https://raw.githubusercontent.com/AdrienAvalon/avash/main/docs/captures/terminal-ssh.png" alt="A real Avash screenshot showing an SSH terminal, saved hosts and connection tools." width="100%">
 </a>
@@ -63,23 +68,24 @@ My focus is making systems administration easier to understand, reproduce and ve
 ## Destructible FPS · development in view
 
 A game project in **Unreal Engine 5.8.2**, built around a ruined factory to explore.
-The public **Marble Walk** milestone shows a first-person visit in the Linux editor.
+Latest public milestone, **Marble Walk** (September 2026): a first-person visit in the
+Linux editor. Destruction and multiplayer still need to be brought into Unreal; the
+Rust prototype remains a reference.
 
-<a href="https://github.com/AdrienAvalon/destructible-fps/blob/main/README.en.md#video">
-  <img src="https://raw.githubusercontent.com/AdrienAvalon/destructible-fps/main/docs/screenshots/2026-09-08-unreal-marble-overview.png" alt="Native Unreal screenshot: the Marble factory and its ruined courtyard. Follow the link to watch the walkthrough." width="100%">
-</a>
+<a href="https://github.com/AdrienAvalon/destructible-fps/blob/main/README.en.md#video"><img src="https://raw.githubusercontent.com/AdrienAvalon/destructible-fps/main/docs/screenshots/2026-09-08-unreal-marble-overview.png" alt="Native Unreal screenshot: the Marble factory and its ruined courtyard. Follow the link to watch the walkthrough." width="480"></a>
 
 [**Watch the video · 32 s**](https://github.com/AdrienAvalon/destructible-fps/blob/main/docs/videos/2026-09-10-marble-walk.mp4) · [Unreal gallery](https://github.com/AdrienAvalon/destructible-fps/blob/main/README.en.md#unreal-screenshots) · [Status and next steps](https://github.com/AdrienAvalon/destructible-fps/blob/main/README.en.md#project-status)
 
-*Editor capture from September 8, 2026. World generated with World Labs / Marble,
-rendered with Cesium for Unreal. Destruction and multiplayer still need to be brought
-into Unreal; the Rust prototype remains a reference. No public Unreal package is announced.*
+## Contributions
+
+- **Avash winget package**: I maintain [`AdrienCros.Avash`](https://github.com/microsoft/winget-pkgs/tree/master/manifests/a/AdrienCros/Avash) in `microsoft/winget-pkgs`, updated with every release.
+- **IronRDP and vnc-rs**: fixes to the RDP and VNC libraries Avash relies on (skewed display with xrdp, hostile input, overflows), each with its tests and [documented here](https://github.com/AdrienAvalon/avash/blob/main/rdp-sidecar/vendor/README.md) (in French).
 
 ## AI · building and questioning
 
-**[Ava](https://github.com/AdrienAvalon/ava/tree/ava-main)** adapts OpenJarvis into a
-French-speaking personal assistant: voice, targeted tools, identity and memory.
-Available capabilities depend on configured services and granted access.
+**Ava** is the French-speaking personal assistant I am building: open models running
+on my own machine, persistent memory and targeted tools that require approval.
+Its code remains private.
 
 **[Avalon Research](https://github.com/AdrienAvalon/avalon-research)** brings together
 exploratory publications in French and English, with their Zenodo references.
@@ -91,10 +97,10 @@ These are independent works; publication does not establish independent scientif
 | Project | Scope |
 |---|---|
 | [AVALON-terminal](https://github.com/AdrienAvalon/AVALON-terminal) | Personal Zsh/tmux setup for Debian/Ubuntu; review the installation before applying it |
-| [Shell-Linux-update](https://github.com/AdrienAvalon/Shell-Linux-update) | Small historical APT script with confirmation |
-| [secu](https://github.com/AdrienAvalon/secu) | Bash exercise covering Unix permissions and text processing |
+| [Shell-Linux-update](https://github.com/AdrienAvalon/Shell-Linux-update) | Small historical APT script with confirmation (archived) |
+| [secu](https://github.com/AdrienAvalon/secu) | Bash exercise covering Unix permissions and text processing (archived) |
 | [server-status-checker](https://github.com/AdrienAvalon/server-status-checker) | Vue/Node.js network reachability dashboard for isolated experiments |
-| [VSCode-chatgpt](https://github.com/AdrienAvalon/VSCode-chatgpt) | Historical API integration experiment, not distributed as a finished extension |
+| [VSCode-chatgpt](https://github.com/AdrienAvalon/VSCode-chatgpt) | Historical API integration experiment, not distributed as a finished extension (archived) |
 
 Each README explains its project's requirements and current state.
 Forks of upstream dependencies and tools also support contributions and experiments.

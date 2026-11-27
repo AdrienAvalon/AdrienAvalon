@@ -178,6 +178,19 @@ badges statiques. Si un badge disparaît de nouveau alors que son service répon
 en direct, puis une variante (ordre ou paramètre neutre) : une erreur mise en cache se reconnaît
 ainsi.
 
+### Mise à jour du contenu — 27 novembre 2026
+
+À la demande du propriétaire : une ligne de preuves sous Avash (winget et paquets directs,
+attestation de provenance Sigstore, plus de 2 000 tests, fuzzing, audits), vérifiée contre le
+README d'Avash ; AUR et Homebrew ne sont pas cités tant qu'ils ne sont pas publiés. Nouvelle
+section « Contributions » (paquet winget, correctifs IronRDP et vnc-rs documentés dans Avash).
+Le paragraphe Ava ne renvoie plus au fork OpenJarvis, devenu obsolète : son code est privé.
+Destructible FPS passe en vignette de 480 px sous le texte ; une image flottante cassait la
+lecture à 390 px. Sept dépôts archivés (Shell-Linux-update, secu, VSCode-chatgpt et les forks
+VSCode-Anywhere, debian-cis, PLFM_RADAR, seerr), après vérification qu'aucune issue ni pull
+request n'y était ouverte. Rendu contrôlé avec l'API Markdown de GitHub (mode `markdown`, pas
+`gfm`, qui force les retours à la ligne) à 1000 et 390 px.
+
 Retirer ou vider le README désactive son affichage sur le profil ; ne pas supprimer le dépôt ou
 changer sa visibilité sans demande du propriétaire. Les [conditions du README de profil](https://docs.github.com/en/account-and-profile/how-tos/profile-customization/managing-your-profile-readme)
 et les [réglages d'épingles](https://docs.github.com/en/account-and-profile/how-tos/profile-customization/pinning-items-to-your-profile)
