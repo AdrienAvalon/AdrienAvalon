@@ -191,6 +191,14 @@ VSCode-Anywhere, debian-cis, PLFM_RADAR, seerr), après vérification qu'aucune 
 request n'y était ouverte. Rendu contrôlé avec l'API Markdown de GitHub (mode `markdown`, pas
 `gfm`, qui force les retours à la ligne) à 1000 et 390 px.
 
+### Exemple Ansible public — 27 novembre 2026
+
+Le tableau « Du terrain au code » renvoie à `ansible-role-xrdp`, extrait nettoyé du rôle xrdp
+d'un dépôt privé (aucun hôte, adresse, domaine ni référence d'annuaire ; contrôlé par gitleaks et
+recherche des noms de la source), publié sous licence MIT avec l'adresse e-mail masquée de GitHub.
+Sa CI (ansible-lint profil production, yamllint, Molecule sur openSUSE Leap 15.6 avec idempotence)
+était verte au moment de l'ajout du lien.
+
 Retirer ou vider le README désactive son affichage sur le profil ; ne pas supprimer le dépôt ou
 changer sa visibilité sans demande du propriétaire. Les [conditions du README de profil](https://docs.github.com/en/account-and-profile/how-tos/profile-customization/managing-your-profile-readme)
 et les [réglages d'épingles](https://docs.github.com/en/account-and-profile/how-tos/profile-customization/pinning-items-to-your-profile)

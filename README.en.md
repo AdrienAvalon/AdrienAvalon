@@ -56,6 +56,10 @@ My focus is making systems administration easier to understand, reproduce and ve
 | **Operations** | Connect monitoring, logs and backups to recovery procedures |
 | **Experiments** | Show reproducible results and distinguish working features from next steps |
 
+A public example: [**ansible-role-xrdp**](https://github.com/AdrienAvalon/ansible-role-xrdp), an Ansible role
+that sets up a multi-session xrdp server (TLS only, XFCE, PipeWire audio), tested on every commit
+by a real installation in a container and a second run that changes nothing.
+
 <p>
   <img src="https://img.shields.io/badge/Linux-0D1117?style=flat-square&amp;logo=linux&amp;logoColor=FCC624" alt="Linux">
   <img src="https://img.shields.io/badge/Ansible-0D1117?style=flat-square&amp;logo=ansible&amp;logoColor=EE0000" alt="Ansible">

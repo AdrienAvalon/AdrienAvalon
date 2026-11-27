@@ -56,6 +56,10 @@ Mon fil conducteur : rendre l’administration plus lisible, reproductible et v�
 | **Exploitation** | Relier supervision, journaux et sauvegardes à des procédures de reprise |
 | **Expérimentation** | Montrer un résultat reproductible et distinguer ce qui fonctionne des prochaines étapes |
 
+Un exemple public : [**ansible-role-xrdp**](https://github.com/AdrienAvalon/ansible-role-xrdp), un rôle Ansible
+qui monte un serveur xrdp multi-session (TLS seul, XFCE, audio PipeWire), testé à chaque commit
+par une vraie installation en conteneur et un second passage sans aucun changement.
+
 <p>
   <img src="https://img.shields.io/badge/Linux-0D1117?style=flat-square&amp;logo=linux&amp;logoColor=FCC624" alt="Linux">
   <img src="https://img.shields.io/badge/Ansible-0D1117?style=flat-square&amp;logo=ansible&amp;logoColor=EE0000" alt="Ansible">
