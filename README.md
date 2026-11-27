@@ -27,8 +27,8 @@ Et, pour explorer d’autres pistes : agents IA et développement d’un FPS sou
 ## Avash · se connecter, travailler, transférer
 
 [![Version publiée](https://img.shields.io/github/v/release/AdrienAvalon/avash?style=flat-square&label=version&color=8b7cf6)](https://github.com/AdrienAvalon/avash/releases/latest)
-[![CI Avash](https://img.shields.io/github/actions/workflow/status/AdrienAvalon/avash/ci.yml?branch=main&style=flat-square&label=CI&logo=github)](https://github.com/AdrienAvalon/avash/actions/workflows/ci.yml)
-[![Téléchargements des versions](https://img.shields.io/github/downloads/AdrienAvalon/avash/total?style=flat-square&label=téléchargements&color=45c7a7)](https://github.com/AdrienAvalon/avash/releases)
+[![CI Avash](https://img.shields.io/github/actions/workflow/status/AdrienAvalon/avash/ci.yml?branch=main&event=push&style=flat-square&label=CI&logo=github)](https://github.com/AdrienAvalon/avash/actions/workflows/ci.yml)
+[![Téléchargements des versions](https://img.shields.io/github/downloads/AdrienAvalon/avash/total?style=flat-square&label=t%C3%A9l%C3%A9chargements&color=45c7a7)](https://github.com/AdrienAvalon/avash/releases)
 [![Licence Avash](https://img.shields.io/github/license/AdrienAvalon/avash?style=flat-square&label=licence)](https://github.com/AdrienAvalon/avash/blob/main/LICENSE)
 
 Terminaux **SSH**, bureaux **RDP / VNC**, transferts **SFTP** et tunnels dans une

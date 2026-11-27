@@ -27,7 +27,7 @@ Alongside them: experiments with AI agents and an FPS project in Unreal Engine.
 ## Avash · connect, work, transfer
 
 [![Published release](https://img.shields.io/github/v/release/AdrienAvalon/avash?style=flat-square&label=release&color=8b7cf6)](https://github.com/AdrienAvalon/avash/releases/latest)
-[![Avash CI](https://img.shields.io/github/actions/workflow/status/AdrienAvalon/avash/ci.yml?branch=main&style=flat-square&label=CI&logo=github)](https://github.com/AdrienAvalon/avash/actions/workflows/ci.yml)
+[![Avash CI](https://img.shields.io/github/actions/workflow/status/AdrienAvalon/avash/ci.yml?branch=main&event=push&style=flat-square&label=CI&logo=github)](https://github.com/AdrienAvalon/avash/actions/workflows/ci.yml)
 [![Release downloads](https://img.shields.io/github/downloads/AdrienAvalon/avash/total?style=flat-square&label=downloads&color=45c7a7)](https://github.com/AdrienAvalon/avash/releases)
 [![Avash license](https://img.shields.io/github/license/AdrienAvalon/avash?style=flat-square&label=license)](https://github.com/AdrienAvalon/avash/blob/main/LICENSE)
 

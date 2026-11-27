@@ -98,8 +98,12 @@ liens directs. Pas de classement prétendant désigner objectivement les « meil
 ## Bio du profil
 
 ```text
-Administrateur systèmes Linux | Automatisation, outils Rust & self-hosting | Avash · SysAdmin-Tools · Recherche IA | Avalon Network
+Linux & automation · Rust/Ansible tools · Avash creator · AI and Unreal Engine experiments · Avalon Network
 ```
+
+Bio relue par l'API du profil public le 27 novembre 2026. Celle du 6 septembre 2026, remplacée
+depuis par le propriétaire : `Administrateur systèmes Linux | Automatisation, outils Rust &
+self-hosting | Avash · SysAdmin-Tools · Recherche IA | Avalon Network`.
 
 La bio du compte n'est pas synchronisée automatiquement depuis Git. La modification de README ne
 change pas la bio latérale. Pour la mettre à jour, utiliser « Edit profile » ou l'API avec le droit
@@ -160,6 +164,19 @@ deux assets correspondent aux SHA-256 locaux ; l'inspection visuelle confirme la
 Un ancien cache de page puis de bannière a été observé et traité par rafraîchissement de page et
 version d'URL d'asset. Les blobs distants des deux README et des deux images correspondent à Git.
 Ces contrôles sont ponctuels, en navigateur isolé sur Linux, et non un test sur téléphone physique.
+
+### Badges dynamiques — 27 novembre 2026
+
+Le badge CI d'Avash pouvait disparaître : Shields.io gardait en cache une erreur 408 pour son URL
+exacte, alors que la même requête sous une autre forme répondait `passing`. Le proxy d'images de
+GitHub masque l'erreur tant que sa propre copie vit, puis la sert à son tour. L'URL porte désormais
+`event=push`, qui borne aussi le badge aux poussées sur `main` (les exécutions de pull request ne le
+font plus varier). Le libellé français du badge de téléchargements contenait un `é` non encodé,
+refusé (HTTP 400) par Shields.io appelé directement : il est encodé (`t%C3%A9l%C3%A9chargements`).
+Après correction, les sept badges dynamiques répondaient HTTP 200 en direct, comme les six
+badges statiques. Si un badge disparaît de nouveau alors que son service répond, tester l'URL exacte
+en direct, puis une variante (ordre ou paramètre neutre) : une erreur mise en cache se reconnaît
+ainsi.
 
 Retirer ou vider le README désactive son affichage sur le profil ; ne pas supprimer le dépôt ou
 changer sa visibilité sans demande du propriétaire. Les [conditions du README de profil](https://docs.github.com/en/account-and-profile/how-tos/profile-customization/managing-your-profile-readme)
