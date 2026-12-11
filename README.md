@@ -19,7 +19,7 @@ Et, pour explorer d’autres pistes : agents IA et développement d’un FPS sou
 
 | Projet | À découvrir |
 |---|---|
-| [**Avash**](https://github.com/AdrienAvalon/avash) | Une application de bureau pour réunir SSH, RDP, VNC et SFTP.<br>[Télécharger une version](https://github.com/AdrienAvalon/avash/releases/latest) |
+| [**Avash**](https://github.com/AdrienAvalon/avash) | Une application de bureau pour réunir SSH, RDP, VNC, SFTP et port série.<br>[Télécharger une version](https://github.com/AdrienAvalon/avash/releases/latest) |
 | [**SysAdmin-Tools**](https://github.com/AdrienAvalon/SysAdmin-Tools) | Un diagnostic Linux en lecture seule, avec un parcours dédié à SLES 12 SP5.<br>[Lire le guide](https://github.com/AdrienAvalon/SysAdmin-Tools#premier-diagnostic) |
 | [**Destructible FPS**](https://github.com/AdrienAvalon/destructible-fps) | Le développement d’un environnement industriel sous Unreal, montré en captures et en vidéo.<br>[Voir la visite](https://github.com/AdrienAvalon/destructible-fps#vidéo) |
 | [**Avalon Research**](https://github.com/AdrienAvalon/avalon-research) | Des publications indépendantes sur la mémoire et les architectures des agents IA.<br>[Parcourir les publications](https://github.com/AdrienAvalon/avalon-research#publications) |
@@ -31,11 +31,11 @@ Et, pour explorer d’autres pistes : agents IA et développement d’un FPS sou
 [![Téléchargements des versions](https://img.shields.io/github/downloads/AdrienAvalon/avash/total?style=flat-square&label=t%C3%A9l%C3%A9chargements&color=45c7a7)](https://github.com/AdrienAvalon/avash/releases)
 [![Licence Avash](https://img.shields.io/github/license/AdrienAvalon/avash?style=flat-square&label=licence)](https://github.com/AdrienAvalon/avash/blob/main/LICENSE)
 
-Terminaux **SSH**, bureaux **RDP / VNC**, transferts **SFTP** et tunnels dans une
+Terminaux **SSH**, bureaux **RDP / VNC**, transferts **SFTP**, **port série** et tunnels dans une
 application **Rust + Tauri**, qui reprend votre configuration OpenSSH.
 
-Installable par **winget** ou en paquets .deb, .rpm, AppImage et macOS. Chaque binaire
-publié porte une **attestation de provenance** vérifiable (Sigstore). Plus de **2 000 tests**
+Disponible en paquets .deb, .rpm, AppImage, installeur Windows et macOS. Chaque binaire
+publié porte une **attestation de provenance** vérifiable (Sigstore). Les [tests](https://github.com/AdrienAvalon/avash/blob/main/docs/qualite.md)
 tournent à chaque commit sous Linux, Windows et macOS, avec du fuzzing et des audits de
 sécurité réguliers.
 
@@ -82,7 +82,7 @@ dans Unreal ; le prototype Rust est conservé comme référence.
 
 ## Contributions
 
-- **Paquet winget d’Avash** : je maintiens [`AdrienCros.Avash`](https://github.com/microsoft/winget-pkgs/tree/master/manifests/a/AdrienCros/Avash) dans `microsoft/winget-pkgs`, mis à jour à chaque version.
+- **Paquet winget d’Avash** : [`AdrienAvalon.Avash`](https://github.com/microsoft/winget-pkgs/pull/499886), proposé à `microsoft/winget-pkgs` et en cours d’intégration.
 - **IronRDP et vnc-rs** : des correctifs aux bibliothèques RDP et VNC qu’utilise Avash (affichage décalé sous xrdp, entrées hostiles, débordements), chacun avec ses tests et [documenté ici](https://github.com/AdrienAvalon/avash/blob/main/rdp-sidecar/vendor/README.md).
 
 ## IA · construire et questionner
