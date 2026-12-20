@@ -57,7 +57,7 @@ is proven and what is not, and CI rechecks the proofs on every commit.
 | Project | Purpose |
 |---|---|
 | [**verifconf**](https://github.com/AVALON-NETWORK/verifconf) | Audits `sshd_config` and `sudoers`. The analysis is proven to match its specification, and CI checks that specification against the real sshd and sudo. Attested static binary. |
-| [**terminal**](https://github.com/AVALON-NETWORK/terminal) | A complete terminal for Debian, Ubuntu, Arch Linux and CachyOS (zsh, tmux, Neovim, fzf…), installed with one command, online or offline. |
+| [**terminal**](https://github.com/AVALON-NETWORK/terminal) | A complete terminal for Debian, Ubuntu and Arch Linux (zsh, tmux, Neovim, fzf…), installed with one command, online or offline. |
 
 Next planned: a tar extractor proven never to write outside the target directory.
 

@@ -57,7 +57,7 @@ dépôt dit ce qui est prouvé, ce qui ne l’est pas, et la CI revérifie les p
 | Projet | Rôle |
 |---|---|
 | [**verifconf**](https://github.com/AVALON-NETWORK/verifconf) | Audit de `sshd_config` et de `sudoers`. L’analyse est prouvée conforme à sa spécification, et la CI confronte cette spécification au vrai sshd et au vrai sudo. Binaire statique attesté. |
-| [**terminal**](https://github.com/AVALON-NETWORK/terminal) | Un terminal complet pour Debian, Ubuntu, Arch Linux et CachyOS (zsh, tmux, Neovim, fzf…), installé en une commande, en ligne ou sans réseau. |
+| [**terminal**](https://github.com/AVALON-NETWORK/terminal) | Un terminal complet pour Debian, Ubuntu et Arch Linux (zsh, tmux, Neovim, fzf…), installé en une commande, en ligne ou sans réseau. |
 
 Prochaine étape prévue : un extracteur d’archives tar prouvé sans écriture hors du dossier cible.
 
