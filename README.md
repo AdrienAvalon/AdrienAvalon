@@ -8,18 +8,20 @@
 
 **J’administre des systèmes Linux et je construis les outils qui me manquent.**
 
-Applications de bureau en Rust, automatisation avec Ansible, infrastructure auto-hébergée.
+Applications de bureau en Rust, automatisation avec Ansible, infrastructure auto-hébergée,
+et des outils système dont la justesse est prouvée formellement.
 Et, pour explorer d’autres pistes : agents IA et développement d’un FPS sous Unreal Engine.
 
-[Français](README.md) · [English](README.en.md) · [Projets](#quatre-projets-pour-commencer) · [Ma démarche](#du-terrain-au-code) · [Contact](https://avalon-network.com)
+[Français](README.md) · [English](README.en.md) · [Projets](#cinq-projets-pour-commencer) · [Ma démarche](#du-terrain-au-code) · [Contact](https://avalon-network.com)
 
 </div>
 
-## Quatre projets pour commencer
+## Cinq projets pour commencer
 
 | Projet | À découvrir |
 |---|---|
 | [**Avash**](https://github.com/AdrienAvalon/avash) | Une application de bureau pour réunir SSH, RDP, VNC, SFTP et port série.<br>[Télécharger une version](https://github.com/AdrienAvalon/avash/releases/latest) |
+| [**verifconf**](https://github.com/AVALON-NETWORK/verifconf) | Un audit de `sshd_config` et de `sudoers` dont l’analyse est prouvée exacte, puis confrontée au vrai sshd et au vrai sudo.<br>[Voir ce qui est prouvé](https://github.com/AVALON-NETWORK/verifconf#ce-qui-est-prouvé-et-ce-qui-ne-lest-pas) |
 | [**SysAdmin-Tools**](https://github.com/AdrienAvalon/SysAdmin-Tools) | Un diagnostic Linux en lecture seule, avec un parcours dédié à SLES 12 SP5.<br>[Lire le guide](https://github.com/AdrienAvalon/SysAdmin-Tools#premier-diagnostic) |
 | [**Destructible FPS**](https://github.com/AdrienAvalon/destructible-fps) | Le développement d’un environnement industriel sous Unreal, montré en captures et en vidéo.<br>[Voir la visite](https://github.com/AdrienAvalon/destructible-fps#vidéo) |
 | [**Avalon Research**](https://github.com/AdrienAvalon/avalon-research) | Des publications indépendantes sur la mémoire et les architectures des agents IA.<br>[Parcourir les publications](https://github.com/AdrienAvalon/avalon-research#publications) |
@@ -44,6 +46,20 @@ sécurité réguliers.
 </a>
 
 [**Découvrir l’application**](https://adrienavalon.github.io/avash/) · [**Installer**](https://github.com/AdrienAvalon/avash#installation) · [Démonstration](https://github.com/AdrienAvalon/avash#avash) · [Tests et qualité](https://github.com/AdrienAvalon/avash/blob/main/docs/qualite.md)
+
+## Avalon Network · des outils prouvés
+
+Sous l’organisation [**AVALON-NETWORK**](https://github.com/AVALON-NETWORK), je publie de petits
+outils Linux qui lisent sans risque des données venues d’ailleurs. Leurs parties critiques sont
+écrites en [Rattle](https://github.com/anthropics/rattle) et vérifiées formellement : chaque
+dépôt dit ce qui est prouvé, ce qui ne l’est pas, et la CI revérifie les preuves à chaque commit.
+
+| Projet | Rôle |
+|---|---|
+| [**verifconf**](https://github.com/AVALON-NETWORK/verifconf) | Audit de `sshd_config` et de `sudoers`. L’analyse est prouvée conforme à sa spécification, et la CI confronte cette spécification au vrai sshd et au vrai sudo. Binaire statique attesté. |
+| [**terminal**](https://github.com/AVALON-NETWORK/terminal) | Un terminal complet pour Debian, Ubuntu, Arch Linux et CachyOS (zsh, tmux, Neovim, fzf…), installé en une commande, en ligne ou sans réseau. |
+
+Prochaine étape prévue : un extracteur d’archives tar prouvé sans écriture hors du dossier cible.
 
 ## Du terrain au code
 
@@ -100,7 +116,7 @@ Ce sont des travaux indépendants ; leur publication ne constitue pas une valida
 
 | Projet | Périmètre |
 |---|---|
-| [AVALON-terminal](https://github.com/AdrienAvalon/AVALON-terminal) | Configuration personnelle Zsh/tmux pour Debian/Ubuntu ; installation à examiner avant application |
+| [AVALON-terminal](https://github.com/AdrienAvalon/AVALON-terminal) | Première configuration Zsh/tmux pour Debian/Ubuntu, remplacée par [terminal](https://github.com/AVALON-NETWORK/terminal) |
 | [Shell-Linux-update](https://github.com/AdrienAvalon/Shell-Linux-update) | Petit script APT historique avec confirmation (archivé) |
 | [secu](https://github.com/AdrienAvalon/secu) | Exercice Bash sur les permissions Unix et le traitement de texte (archivé) |
 | [server-status-checker](https://github.com/AdrienAvalon/server-status-checker) | Tableau de bord Vue/Node.js de joignabilité réseau, destiné aux essais isolés |

@@ -8,18 +8,20 @@
 
 **I run Linux systems and build the tools I wish I had.**
 
-Rust desktop applications, Ansible automation and self-hosted infrastructure.
+Rust desktop applications, Ansible automation, self-hosted infrastructure,
+and system tools whose correctness is formally proven.
 Alongside them: experiments with AI agents and an FPS project in Unreal Engine.
 
-[Français](README.md) · [English](README.en.md) · [Projects](#four-projects-to-start-with) · [How I work](#from-everyday-needs-to-code) · [Contact](https://avalon-network.com)
+[Français](README.md) · [English](README.en.md) · [Projects](#five-projects-to-start-with) · [How I work](#from-everyday-needs-to-code) · [Contact](https://avalon-network.com)
 
 </div>
 
-## Four projects to start with
+## Five projects to start with
 
 | Project | Explore |
 |---|---|
 | [**Avash**](https://github.com/AdrienAvalon/avash) | A desktop application bringing SSH, RDP, VNC, SFTP and serial ports together.<br>[Download a release](https://github.com/AdrienAvalon/avash/releases/latest) |
+| [**verifconf**](https://github.com/AVALON-NETWORK/verifconf) | An audit of `sshd_config` and `sudoers` whose analysis is proven exact, then checked against the real sshd and sudo.<br>[See what is proven](https://github.com/AVALON-NETWORK/verifconf#english) |
 | [**SysAdmin-Tools**](https://github.com/AdrienAvalon/SysAdmin-Tools) | Read-only Linux diagnostics with a dedicated SLES 12 SP5 workflow.<br>[Read the guide](https://github.com/AdrienAvalon/SysAdmin-Tools/blob/main/README.en.md#first-diagnosis) |
 | [**Destructible FPS**](https://github.com/AdrienAvalon/destructible-fps) | An industrial environment in Unreal, documented with screenshots and video.<br>[Watch the walkthrough](https://github.com/AdrienAvalon/destructible-fps/blob/main/README.en.md#video) |
 | [**Avalon Research**](https://github.com/AdrienAvalon/avalon-research) | Independent publications on AI agent memory and architecture.<br>[Browse publications](https://github.com/AdrienAvalon/avalon-research/blob/main/README.en.md#publications) |
@@ -44,6 +46,20 @@ audits.
 </a>
 
 [**Explore the application**](https://adrienavalon.github.io/avash/) · [**Install**](https://github.com/AdrienAvalon/avash/blob/main/README.en.md#install) · [Demo](https://github.com/AdrienAvalon/avash#avash) · [Tests and quality](https://github.com/AdrienAvalon/avash/blob/main/docs/qualite.md)
+
+## Avalon Network · proven tools
+
+Under the [**AVALON-NETWORK**](https://github.com/AVALON-NETWORK) organization, I publish small
+Linux tools built to read untrusted input safely. Their critical parts are written in
+[Rattle](https://github.com/anthropics/rattle) and formally verified: each repository states what
+is proven and what is not, and CI rechecks the proofs on every commit.
+
+| Project | Purpose |
+|---|---|
+| [**verifconf**](https://github.com/AVALON-NETWORK/verifconf) | Audits `sshd_config` and `sudoers`. The analysis is proven to match its specification, and CI checks that specification against the real sshd and sudo. Attested static binary. |
+| [**terminal**](https://github.com/AVALON-NETWORK/terminal) | A complete terminal for Debian, Ubuntu, Arch Linux and CachyOS (zsh, tmux, Neovim, fzf…), installed with one command, online or offline. |
+
+Next planned: a tar extractor proven never to write outside the target directory.
 
 ## From everyday needs to code
 
@@ -100,7 +116,7 @@ These are independent works; publication does not establish independent scientif
 
 | Project | Scope |
 |---|---|
-| [AVALON-terminal](https://github.com/AdrienAvalon/AVALON-terminal) | Personal Zsh/tmux setup for Debian/Ubuntu; review the installation before applying it |
+| [AVALON-terminal](https://github.com/AdrienAvalon/AVALON-terminal) | First Zsh/tmux setup for Debian/Ubuntu, superseded by [terminal](https://github.com/AVALON-NETWORK/terminal) |
 | [Shell-Linux-update](https://github.com/AdrienAvalon/Shell-Linux-update) | Small historical APT script with confirmation (archived) |
 | [secu](https://github.com/AdrienAvalon/secu) | Bash exercise covering Unix permissions and text processing (archived) |
 | [server-status-checker](https://github.com/AdrienAvalon/server-status-checker) | Vue/Node.js network reachability dashboard for isolated experiments |

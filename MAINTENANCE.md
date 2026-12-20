@@ -7,16 +7,21 @@ Les noms et liens des projets restent ceux de leurs dépôts.
 
 ## Parcours de lecture
 
-La version portfolio met en avant Avash, puis l'outillage Linux, puis les explorations FPS et IA.
+La version portfolio met en avant Avash, puis les outils prouvés d'AVALON-NETWORK et l'outillage
+Linux, puis les explorations FPS et IA.
 Conserver une introduction courte, les badges après les projets et un lien vers les preuves de
 qualité plutôt que des chiffres recopiés. Ne pas remettre les quatre projets au même niveau de
-maturité : le FPS reste un prototype et la recherche reste exploratoire.
+maturité : le FPS reste un prototype et la recherche reste exploratoire. Les outils prouvés
+disent toujours ce qui est prouvé et ce qui ne l'est pas : ne pas écrire « sans bogue ».
 
 ## Sources de vérité
 
 - Bio et identité : champs publics existants du compte et choix du propriétaire.
 - Avash : [README](https://github.com/AdrienAvalon/avash), documentation et releases du projet.
 - Outils Linux : [SysAdmin-Tools](https://github.com/AdrienAvalon/SysAdmin-Tools).
+- Outils prouvés : [profil de l'organisation](https://github.com/AVALON-NETWORK/.github/blob/main/profile/README.md),
+  [verifconf](https://github.com/AVALON-NETWORK/verifconf) (section « Ce qui est prouvé ») et
+  [terminal](https://github.com/AVALON-NETWORK/terminal).
 - FPS : [guide de reprise](https://github.com/AdrienAvalon/destructible-fps/blob/main/REPRISE.md) ; ne pas présenter l'objectif photoréaliste comme atteint.
 - Recherche : [avalon-research](https://github.com/AdrienAvalon/avalon-research) ; travaux exploratoires indépendants, pas de validation scientifique ou d'évaluation par les pairs supposée.
 - Activité et contact : [site public](https://avalon-network.com).
@@ -198,6 +203,21 @@ d'un dépôt privé (aucun hôte, adresse, domaine ni référence d'annuaire ; c
 recherche des noms de la source), publié sous licence MIT avec l'adresse e-mail masquée de GitHub.
 Sa CI (ansible-lint profil production, yamllint, Molecule sur openSUSE Leap 15.6 avec idempotence)
 était verte au moment de l'ajout du lien.
+
+### Outils prouvés — 20 décembre 2026
+
+Nouvelle section « Avalon Network · des outils prouvés » (verifconf, terminal, extracteur tar
+annoncé comme prévu) placée après Avash, et verifconf ajouté au tableau d'entrée, devenu « Cinq
+projets ». AVALON-terminal est présenté comme remplacé par `AVALON-NETWORK/terminal`. Les
+descriptions reprennent les README des dépôts sans chiffre de version. Bio proposée, à appliquer
+par le propriétaire (le jeton n'a pas la portée `user`) :
+
+```text
+Linux & automation · Rust/Ansible tools · formally verified system tools · Avash creator · AI and Unreal Engine experiments · Avalon Network
+```
+
+Épingles relues le même jour : SysAdmin-Tools, avalon-research et destructible-fps ; Avash n'y
+figurait plus. Les épingles ne se changent que dans l'interface.
 
 Retirer ou vider le README désactive son affichage sur le profil ; ne pas supprimer le dépôt ou
 changer sa visibilité sans demande du propriétaire. Les [conditions du README de profil](https://docs.github.com/en/account-and-profile/how-tos/profile-customization/managing-your-profile-readme)
