@@ -215,7 +215,8 @@ descriptions reprennent les README des dépôts sans chiffre de version. Bio app
 Linux & automation · Rust/Ansible tools · formally verified system tools · Avash creator · AI and Unreal Engine experiments · Avalon Network
 ```
 
-Épingles relues le même jour : SysAdmin-Tools, avalon-research, destructible-fps et Avash. Les
+Épingles relues le même jour : SysAdmin-Tools, avalon-research, destructible-fps, Avash et
+verifconf (ajouté par le propriétaire). Les
 épingles ne se changent que dans l'interface.
 
 Retirer ou vider le README désactive son affichage sur le profil ; ne pas supprimer le dépôt ou
