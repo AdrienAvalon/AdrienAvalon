@@ -209,15 +209,14 @@ Sa CI (ansible-lint profil production, yamllint, Molecule sur openSUSE Leap 15.6
 Nouvelle section « Avalon Network · des outils prouvés » (verifconf, terminal, extracteur tar
 annoncé comme prévu) placée après Avash, et verifconf ajouté au tableau d'entrée, devenu « Cinq
 projets ». AVALON-terminal est présenté comme remplacé par `AVALON-NETWORK/terminal`. Les
-descriptions reprennent les README des dépôts sans chiffre de version. Bio proposée, à appliquer
-par le propriétaire (le jeton n'a pas la portée `user`) :
+descriptions reprennent les README des dépôts sans chiffre de version. Bio appliquée le même jour :
 
 ```text
 Linux & automation · Rust/Ansible tools · formally verified system tools · Avash creator · AI and Unreal Engine experiments · Avalon Network
 ```
 
-Épingles relues le même jour : SysAdmin-Tools, avalon-research et destructible-fps ; Avash n'y
-figurait plus. Les épingles ne se changent que dans l'interface.
+Épingles relues le même jour : SysAdmin-Tools, avalon-research, destructible-fps et Avash. Les
+épingles ne se changent que dans l'interface.
 
 Retirer ou vider le README désactive son affichage sur le profil ; ne pas supprimer le dépôt ou
 changer sa visibilité sans demande du propriétaire. Les [conditions du README de profil](https://docs.github.com/en/account-and-profile/how-tos/profile-customization/managing-your-profile-readme)
